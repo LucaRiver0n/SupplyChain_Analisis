@@ -1,0 +1,5 @@
+transportista_id,nombre,modalidad
+1,TransVeloz,Terrestre
+2,CargaSegura,Terrestre
+3,EcoFlete,Terrestre
+4,Ruta Express,Courier
